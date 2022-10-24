@@ -1,4 +1,4 @@
-De resultaten van de toegankelijkheidstest van [https://www.vsodaafgeluk.nl/](https://www.vsodaafgeluk.nl/).
+De resultaten van de toegankelijkheidstest van de website van [VSO Daaf Geluk](https://www.vsodaafgeluk.nl/).
 
 # Lighthouse score
 
