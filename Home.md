@@ -16,6 +16,7 @@ _Oplossing_
 
 Verwijder de parameter `user-scalable="no"` uit het `<meta name="viewport">` element zodat de gebruiker kan zoomen en zorg dat de `maximum-scale` parameter niet minder is dan 2.
 
+
 **Contrast**
 
 ![Lighthouse-test-DG-problem-2a](https://user-images.githubusercontent.com/112859814/197487011-0753e865-2407-4362-8c74-ed23e21a78a6.png)
