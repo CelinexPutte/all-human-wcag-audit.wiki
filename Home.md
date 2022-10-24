@@ -32,7 +32,7 @@ Welcome to the all-human-wcag-audit wiki!
 * **<html> element has a [lang] attribute**
 * **<html> element has a valid value for its [lang] attribute**
 * **Links have a discernible name**
-* **Lists contain only <li> elements and script supporting elements (<script> and <template>).**
+* **Lists contain only <li> elements and script supporting elements (<script> and <template>)**
 * **List items (<li>) are contained within <ul> or <ol> parent elements**
 * **No element has a [tabindex] value greater than 0**
 * **Heading elements appear in a sequentially-descending order**
