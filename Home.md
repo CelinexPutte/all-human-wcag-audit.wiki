@@ -22,6 +22,12 @@ Verwijder de parameter `user-scalable="no"` uit het `<meta name="viewport">` ele
 
 ![Lighthouse-test-DG-problem-2b](https://user-images.githubusercontent.com/112859814/197487014-4b8be938-2692-441f-96f4-c7f31386de4a.png)
 
+Alle elementen met tekst moeten een aanzienlijk contrast tussen de tekst in de voorgrond en achtergrondkleuren erachter hebben volgens het WCAG AA contrast ratio.
+
+_Oplossing_
+
+Zorg ervoor dat het kleurcontrast minimaal 4.5:1 voor kleine tekst en 3:1 voor grote tekst is, zelfs als de tekst onderdeel is van een afbeelding. Gebruik ook een contrast checker zoals bijvoorbeeld op de site van [webaim](https://webaim.org/resources/contrastchecker/).
+
 ## Goede uitkomsten
 
 * **[aria-*] attributes match their roles**
