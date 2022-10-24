@@ -6,10 +6,10 @@ Welcome to the all-human-wcag-audit wiki!
 
 ## Problemen
 
-### Best practices
+**Best practices**
 ![Lighthouse-test-DG-problem-1](https://user-images.githubusercontent.com/112859814/197487004-d4774783-aaed-45ba-8029-87216e205069.png)
 
-### Contrast
+**Contrast**
 ![Lighthouse-test-DG-problem-2a](https://user-images.githubusercontent.com/112859814/197487011-0753e865-2407-4362-8c74-ed23e21a78a6.png)
 
 ![Lighthouse-test-DG-problem-2b](https://user-images.githubusercontent.com/112859814/197487014-4b8be938-2692-441f-96f4-c7f31386de4a.png)
