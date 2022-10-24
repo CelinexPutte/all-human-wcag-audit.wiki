@@ -19,3 +19,5 @@ Welcome to the all-human-wcag-audit wiki!
 ![Lighthouse-test-DG-good-a](https://user-images.githubusercontent.com/112859814/197487691-38c03ecb-b076-4788-bc9b-be202852cdb1.png)
 
 ![Lighthouse-test-DG-good-b](https://user-images.githubusercontent.com/112859814/197487699-23c77d86-e94e-4a99-bc64-efec4c427d20.png)
+
+**[aria-*] attributes match their roles**
