@@ -17,7 +17,7 @@ Welcome to the all-human-wcag-audit wiki!
 ## Goede uitkomsten
 
 * **[aria-*] attributes match their roles**
-* **[aria-hidden="true"] is not present on the document <body>**
+* **[aria-hidden="true"] is not present on the document `<body>`**
 * **[role]s have all required [aria-*] attributes**
 * **[role] values are valid**
 * **[aria-*] attributes have valid values**
@@ -27,12 +27,12 @@ Welcome to the all-human-wcag-audit wiki!
 * **Form elements have associated labels**
 * **button, link, and menuitem elements have accessible names**
 * **The page contains a heading, skip link, or landmark region**
-* **Document has a <title> element**
-* **<frame> or <iframe> elements have a title**
-* **<html> element has a [lang] attribute**
-* **<html> element has a valid value for its [lang] attribute**
+* **Document has a `<title>` element**
+* **`<frame>` or `<iframe>` elements have a title**
+* **`<html>` element has a [lang] attribute**
+* **`<html>` element has a valid value for its [lang] attribute**
 * **Links have a discernible name**
-* **Lists contain only <li> elements and script supporting elements (<script> and <template>)**
-* **List items (<li>) are contained within <ul> or <ol> parent elements**
+* **Lists contain only `<li>` elements and script supporting elements (`<script>` and `<template>`)**
+* **List items (`<li>`) are contained within `<ul>` or `<ol>` parent elements**
 * **No element has a [tabindex] value greater than 0**
 * **Heading elements appear in a sequentially-descending order**
