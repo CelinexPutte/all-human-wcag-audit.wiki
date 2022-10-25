@@ -1,3 +1,5 @@
+De resultaten van de handmatige toegankelijkheidstest van de website van [VSO Daaf Geluk](https://www.vsodaafgeluk.nl/).
+
 # Keyboard test
 
 **Er is een zichtbare focus style**
